@@ -329,7 +329,7 @@ function startQuiz() {
         index++;
 
         if (index < quizzes.length) {
-            setTimeout(showQuiz, 1000);
+            setTimeout(showQuiz, 2500);
         } else {
             setTimeout(showScore, 1500);
         }
